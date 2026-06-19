@@ -1,0 +1,12 @@
+# Ignorar dados biológicos pesados
+data/*.fastq
+data/*.fastq.gz
+data/*.fa
+data/*.fasta
+data/*.sf
+
+# Ignorar arquivos temporários e logs do Nextflow
+.nextflow/
+work/
+.nextflow.log*
+.nextflow/
